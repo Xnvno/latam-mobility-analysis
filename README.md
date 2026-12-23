@@ -1,10 +1,10 @@
 # Latam Mobility Analysis
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Xnvno/latam-mobility-analysis/blob/main/latam-mobility-analysis.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Xnvno/latam-mobility-analysis/blob/main/latam_mobility_analysis.ipynb)
 
 ## 📂 Contenido del repositorio
 
-- `latam-mobility-analysis.ipynb`: Notebook con la limpieza, procesamiento, analisis y visualizacion de los datos.
+- `latam_mobility_analysis.ipynb`: Notebook con la limpieza, procesamiento, analisis y visualizacion de los datos.
 - `README.md`: Documentacion del proyecto.
 
 ## ▶ Como abrir el notebook en Google Colab
